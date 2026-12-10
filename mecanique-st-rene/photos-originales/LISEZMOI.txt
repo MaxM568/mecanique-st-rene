@@ -1,0 +1,3 @@
+Déposez ici vos photos originales (devanture.jpg ou .webp, et facultativement partage.jpg),
+puis lancez : python3 scripts/prepare-photos.py
+devanture.webp = la photo de jour de la devanture fournie pour le site.

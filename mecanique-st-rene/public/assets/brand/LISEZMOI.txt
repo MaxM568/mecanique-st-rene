@@ -1,0 +1,9 @@
+Logos Bumper to Bumper
+----------------------
+bumper-to-bumper-blanc.png : logo principal blanc fourni (fichier officiel, converti du GIF sans modification des pixels), utilisé sur fond noir.
+Il est affiché à 56 px de haut (en-tête) et 64 px (pied de page). Ne pas le modifier ni le redessiner (guide de marque).
+
+Encore à demander à marketing@bumpertobumper.ca :
+- le logo en SVG (plus net que le GIF) et la version noire pour fond blanc,
+- l'icône B (pour la favicon : /favicon.svg ou /favicon.ico),
+- la confirmation de la mise en page « alliance de marques » pour un site web (logo + Service auto + nom de l'atelier).

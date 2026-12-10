@@ -1,0 +1,60 @@
+{
+  "placeId": "ChIJL38o8fEazkwRlnZQv8vsDc0",
+  "rating": 4.5,
+  "count": 71,
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bumper+to+Bumper+Auto+Service+-+M%C3%A9canique+St-Ren%C3%A9+570+boul+Saint-Ren%C3%A9+Ouest+Gatineau",
+  "fetchedAt": "2026-11-30",
+  "note": "Note et nombre d'avis lus sur la fiche Google le 30 novembre 2026. Les avis affichés ont été choisis et fournis par le propriétaire (avis Google 5 étoiles). Avec la clé d'API Google, seuls la note et le nombre d'avis sont mis à jour chaque semaine; ces cartes d'avis ne changent jamais toutes seules. placeId a été calculé à partir de l'identifiant de la fiche : vérifiez-le avec l'outil « Place ID Finder » de Google. Chaque avis a une traduction (« translations ») pour que la page française soit entièrement en français et la page anglaise entièrement en anglais; la carte indique « traduit de … ».",
+  "reviews": [
+    {
+      "author": "Jay K.",
+      "rating": 5,
+      "text": "Honest friendly staff, great prices and good work. Quality mechanic shop in gatineau that is also fully bilingual.",
+      "lang": "en",
+      "publishTime": null,
+      "translations": {
+        "fr": "Personnel honnête et sympathique, excellents prix et du bon travail. Garage de qualité à Gatineau, en plus d’être entièrement bilingue."
+      }
+    },
+    {
+      "author": "Nicole C",
+      "rating": 5,
+      "text": "He fixed my car. The cost was very reasonable. I was so stressed because my car almost never wanted to start. I have great confidence in this mechanic.",
+      "lang": "en",
+      "publishTime": null,
+      "translations": {
+        "fr": "Il a réparé mon auto. Le coût était très raisonnable. Je vivais beaucoup de stress, car mon auto refusait presque toujours de démarrer. J’ai une grande confiance en ce mécanicien."
+      }
+    },
+    {
+      "author": "Marc C",
+      "rating": 5,
+      "text": "Absolutely outstanding service from start to finish. Work carried out extremely professionally and quickly! Well done!",
+      "lang": "en",
+      "publishTime": null,
+      "translations": {
+        "fr": "Un service absolument exceptionnel du début à la fin. Travail réalisé de façon extrêmement professionnelle et rapide ! Bravo !"
+      }
+    },
+    {
+      "author": "Eric F.",
+      "rating": 5,
+      "text": "The best place in the Outaouais region for your American cars! They're more qualified than the dealerships! And the prices are simply unbeatable!! My go-to place!!",
+      "lang": "en",
+      "publishTime": null,
+      "translations": {
+        "fr": "Le meilleur endroit de l’Outaouais pour vos voitures américaines ! Ils sont plus qualifiés que les concessionnaires ! Et les prix sont tout simplement imbattables !! Mon endroit de confiance !!"
+      }
+    },
+    {
+      "author": "Mohammed A",
+      "rating": 5,
+      "text": "Service ponctuel, professionnel et fiable. Je recommande et je reviendrai c'est sûr. Merci à toute l'équipe !!!!",
+      "lang": "fr",
+      "publishTime": null,
+      "translations": {
+        "en": "Punctual, professional and reliable service. I recommend them and I will definitely be back. Thank you to the whole team!!!!"
+      }
+    }
+  ]
+}
